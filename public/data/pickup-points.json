@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-11-28",
+  "source": "Официальные карточки пунктов выдачи СДЭК по ссылкам sourceUrl. Для списка адресов Чебоксар использована дополнительная сверка со списком vcdek.ru, обновлённым 29.10.2026. Дата проверки реестра — 28.11.2026.",
+  "points": [
+    {
+      "code": "CHBK6",
+      "city": "Чебоксары",
+      "address": "пр-т 9-й Пятилетки, 3",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk6/"
+    },
+    {
+      "code": "CHBK76",
+      "city": "Чебоксары",
+      "address": "пр-т Геннадия Айги, 23",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk76/"
+    },
+    {
+      "code": "CHBK66",
+      "city": "Чебоксары",
+      "address": "пр-т Тракторостроителей, 54, корп. 1",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk66/"
+    },
+    {
+      "code": "CHBK70",
+      "city": "Чебоксары",
+      "address": "ул. Богдана Хмельницкого, 65",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk70/"
+    },
+    {
+      "code": "CHBK2",
+      "city": "Чебоксары",
+      "address": "ул. Водопроводная, 22",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk2/"
+    },
+    {
+      "code": "CHBK7",
+      "city": "Чебоксары",
+      "address": "ул. Гражданская, 95",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk7/"
+    },
+    {
+      "code": "CHBK8",
+      "city": "Чебоксары",
+      "address": "ул. Гузовского, 16",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk8/"
+    },
+    {
+      "code": "CHBK10",
+      "city": "Чебоксары",
+      "address": "ул. Ленинского Комсомола, 23, корп. 3",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk10/"
+    },
+    {
+      "code": "CHBK16",
+      "city": "Чебоксары",
+      "address": "ул. Мичмана Павлова, 76",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk16/"
+    },
+    {
+      "code": "CHBK9",
+      "city": "Чебоксары",
+      "address": "ул. Новогородская, 34",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk9/"
+    },
+    {
+      "code": "CHBK73",
+      "city": "Чебоксары",
+      "address": "ул. Пирогова, 1, корп. 6",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk73/"
+    },
+    {
+      "code": "CHBK77",
+      "city": "Чебоксары",
+      "address": "ул. Фёдора Гладкова, 34",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk77/"
+    },
+    {
+      "code": "CHBK1",
+      "city": "Чебоксары",
+      "address": "ул. Юрия Гагарина, 27",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/chbk1/"
+    },
+    {
+      "code": "NVCH3",
+      "city": "Новочебоксарск",
+      "address": "ул. 10-ой Пятилетки, 31",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/nvch3/"
+    },
+    {
+      "code": "NVCH2",
+      "city": "Новочебоксарск",
+      "address": "ул. Винокурова, 35",
+      "availableForPickup": true,
+      "sourceUrl": "https://www.cdek.ru/ru/offices/view/nvch2/"
+    }
+  ]
+}
